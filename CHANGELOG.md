@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## 2026-12-12 — Custom app icon
+
+### Added
+- **Custom icon** for the browser tab and the iPhone Home Screen: base map with two base markers and a glowing lantern pin (replacing the gorgon.live hub favicon it borrowed). Files: `icons/icon.svg` (source), `icons/apple-touch-icon.png` (180), `icons/icon-192.png`, `icons/icon-512.png`. `index.html` links `icons/icon.svg` and `icons/apple-touch-icon.png`.
+
+### Notes
+- iOS takes the Home Screen icon only when the shortcut is added. If one already exists, remove it and add it again.
+
 ## 2026-11-11 — Accuracy review
 
 Full fact check against Pindrop's per-structure game-data pages, palworld.tools, the Palworld wiki and several guides.

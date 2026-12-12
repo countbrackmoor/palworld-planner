@@ -34,3 +34,7 @@ Pure HTML, CSS and vanilla JS. Google Fonts is the only external request. Loads 
 ## Standing
 
 Unofficial fan tool. Not affiliated with or endorsed by Pocketpair.
+
+## Icon
+
+`icons/icon.svg` is the source (base map with two base markers and a glowing lantern pin). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
